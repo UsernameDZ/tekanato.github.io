@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light dark;
+
+  --light-bg: rgb(255, 0, 170);
+  --light-bgaccent: #fbff00;
+  --light-color: #e9e62b;
+  --light-accent: #2b1ea0;
+
+  /*--light-bg: #f6f6f6;
+  --light-bgaccent: #d6e4f0;
+  --light-color: #212121;
+  --light-accent: #1e56a0;*/
+
+  --dark-bg: #212121;
+  --dark-bgaccent: #323232;
+  --dark-color: rgb(248, 248, 255);
+  --dark-accent: #ff14c6;
+}
+
+.light {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+
+
+.infoVersions h1 {
+    margin: 5px 0 2px 0;
+}
+
+.infoVersions p {
+    margin: 0 0 20px 10px;
+}
+
+.infoVersions p:nth-child(n+19) {
+    margin: 0 0 60px 10px;
+}

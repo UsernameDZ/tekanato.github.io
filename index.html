@@ -1,12 +1,24 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
+<head> 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="myWeb.css">
+
+    <link rel="stylesheet" href="css/myWeb.css">
+    <link rel="stylesheet" href="css/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="css/faviconANdCursors/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="css/faviconANdCursors/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="css/faviconANdCursors/favicon-16x16.png">
+    <link rel="manifest" href="css/faviconANdCursors/site.webmanifest">
+
     <script src="https://kit.fontawesome.com/629d85c946.js" crossorigin="anonymous"></script>
     <title>tekanto</title>
-</head>
+</head> 
 
 <!-- Hello user. Idk what are you doing here
 Если вы это читаете значит вы зачем то залезли в код моего сайта на GitHubю
@@ -15,47 +27,90 @@ ALTERGAN, привет🥰-->
 
 <body>
     <header class="header">
-        <h1 class="header_title">Сайт от Хлеба</h1>
+        <div class="menu_and_title">
+            <button class="nav_icon_button"><i class="fa-solid fa-bars nav_icon"></i></button>
+            <h1 class="header_title">Сайт от Хлеба</h1>
+        </div>
+        
         <div class="header_icons">
-            <a href="https://t.me/kpessu"><i class="fa-brands fa-telegram icon"></i></a>
-            <a href="https://github.com/UsernameDZ"><i class="fa-brands fa-github icon"></i></a>
-            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1&pp=ygUJcmljayByb2xsoAcB"><i class="fa-solid fa-question icon"></i></a>
+            <a href="https://t.me/kpessu" target="_blank"><i class="fa-brands fa-telegram icon"></i></a>
+            <a href="https://github.com/UsernameDZ" target="_blank"><i class="fa-brands fa-github icon"></i></a>
+            <a href="https://youtu.be/dQw4w9WgXcQ?si=iwt0Ke6GvroTTI7d&t=1" target="_blank"><i class="fa-solid fa-question icon"></i></a>
             <p class="icon_separator">|</p>
             <i onclick="theme()" class="fa-solid fa-sun icon theme_icon"></i>
         </div>
-        
     </header>
 
-    <div class="pages_buttons_div"> 
-        <a href="index.html" class="page_button"><button>Главная</button></a>
-        <a href="photos.html" class="page_button"><button>Галерея</button></a>
-        <a href="games.html" class="page_button"><button>Игры</button></a>
-        <a href="music.html" class="page_button"><button>Музыка</button></a>
-        <a href="js.html" class="page-button"><button>JS</button></a>
+    <div class="page">
+        <nav class="nav">
+            <a href="index.html" class="page_button"><button><span class="nav_accent">Главная</span></button></a>
+            <a href="photos.html" class="page_button"><button>Галерея</button></a>
+            <a href="chat.html" class="page_button"><button>Чат</button></a>
+            <a href="games.html" class="page_button"><button>Игры и петы</button></a>
+            <a href="music.html" class="page_button"><button>Музыка</button></a>
+            <a href="jokes.html" class="page_button"><button>Приколы</button></a>
+            <a href="cod.html" class="page_button marginBottom"><button>Код</button></a>
+            <a href="versions.html"><button>Что нового в версии 2.0?</button></a>
+            <a class="page_button"><button>Тут не могла бы быть ваша реклама</button></a>
+        </nav>
+
+        <main class="main">
+            <div class="aboutMe">
+                <!--<div class="avatarsDiv">
+                    <div class="avatar">
+                        <img class="avatars Hleb" alt="Hleb (Bread)" src="images/indexImages/png-klev-club-c6rl-p-khleb-png-1-pink.png">
+                        <img class="avatars Kana" alt="Arima Kana" src="images/indexImages/arimaKana2.jpg">
+                    </div>
+                    <div class="avatarsDivInner">
+                        <div class="avatarFront">
+                            <img class="avatars Hleb" alt="Hleb (Bread)" src="images/indexImages/png-klev-club-c6rl-p-khleb-png-1-pink.png" style="width:300px;height:300px;">
+                        </div>
+                        <div class="avatarsBack">
+                            <img class="avatars Kana" alt="Arima Kana" src="images/indexImages/arimaKana2.jpg" style="width:300px;height:300px;">
+                        </div>
+                    </div>
+                </div>-->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                      <div class="flip-card-front">
+                        <img src="images/indexImages/png-klev-club-c6rl-p-khleb-png-1-pink.png" alt="Avatar" style="width:100%;">
+                      </div>
+                      <div class="flip-card-back">
+                        <img src="images/indexImages/arimaKana2.jpg" alt="Avatar" style="width:100%;">
+                      </div>
+                    </div>
+                  </div>
+                <p>Приветствую, я Хлеб (Bread, @klee8800, @kana8800). Учусь что-бы поступить на инженера в будущем. <br> <br>
+                    Сайт запущен на GitHub Pages ради интереса. Написан на чистом HTML, CSS и JS почти без помощи ИИ.<br> <br>
+                    Это бета версия сайта. Я его забросил на пол года, вот сейчас за каникулы хочу добавить чего. <br> <br>
+                    Да, он немного сырой, особонно эта страничка, знаю. <br> <br>
+                    Что тут ещё добавить. </p>
+            </div>
+            <!--<button onclick="hbchange()" id="bwaaaButton">@bwaaakalka, нажми</button>-->
+        </main>
+
+        <footer class="footer">
+            <p class="footer_text">Этот сайт - шутка. V 1.7 от 04/08/2025</p>
+            <div class="header_icons">
+                <a href="https://t.me/kpessu" target="_blank"><i class="fa-brands fa-telegram icon"></i></a>
+                <a href="https://github.com/UsernameDZ" target="_blank"><i class="fa-brands fa-github icon"></i></a>
+            </div>
+        </footer>
     </div>
-    
-    <p>Как вы видете, тут уже есть полупустые страницы кроме основной<br>Скоро будут ещё вещи, и Япония с kanjo тоже</p>
-    
-    <p class="clock_bomb_p" id="timer">05:00</p>
+    <!--
+    <div class="cookies">
+        <div class="cookies_text">
+            <p class="cookies_about">На этом сайте есть печеньки (cookies), но играть в неё лучше с друзьми</p>
+            <p class="cookies_language"></p>
+        </div>
 
-    <img src="images/catkyytdjd.jpeg" alt="Image" width="300" height="200" id="catimg">
+        <div class="cookies_buttons">
+            <button class="cookies_button">Принять</button>
+            <button class="cookies_button">Принять</button>
+        </div>
+    </div>-->
 
-    <div class="random_buttons_div">
-        <button onclick="playSound1()">Нажми</button>
-        <button onclick="changeTitle()">Нажми</button>
-        <button onclick="randomColorBody()">Нажми</button>
-        <button onclick="playSound2()">Нажми</button>
-        <button onclick="changeAll()">Нажми</button>
-    </div>
-    <p>Пишите идеи что хотите тут видеть в <a href="https://t.me/kpessu">тг канале</a></p>
-
-    <button class="bombButton" onclick="bomb()">Что</button>
-    <img src="images/bombAtomic.gif" alt="Bomb" class="bombImg hidden">
-
-    <footer class="footer">
-        <p class="footer_text">Этот сайт - шутка. V 1.7 от 04/08/2025 (нет август T_T)</p>
-    </footer>
-
-    <script src="myWeb.js"></script>
+    <script src="js/myWeb.js"></script>
+    <script src="js/index.js"></script>
 </body>
 </html>

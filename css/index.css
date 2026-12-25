@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light dark;
+
+  --light-bg: rgb(255, 0, 170);
+  --light-bgaccent: #fbff00;
+  --light-color: #e9e62b;
+  --light-accent: #2b1ea0;
+
+  /*--light-bg: #f6f6f6;
+  --light-bgaccent: #d6e4f0;
+  --light-color: #212121;
+  --light-accent: #1e56a0;*/
+
+  --dark-bg: #212121;
+  --dark-bgaccent: #323232;
+  --dark-color: rgb(248, 248, 255);
+  --dark-accent: #ff14c6;
+}
+ 
+.light {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+
+/*
+.avatarsDiv {
+  perspective: 1000px;
+
+  height: 100px;
+  width: 100px; 
+
+  margin: 0 5px 5px 0;
+}
+
+.avatar {
+  height: 100%;
+  width: 100%;
+
+  position: relative;
+
+  transform-style: preserve-3d;
+  transition: all 1s ease;
+}
+
+.avatarsDiv:hover .avatar {
+  transform: rotateY(180deg);
+}
+
+.avatars {
+  position: absolute;
+
+  width: 10vh;
+  height: 100%;
+
+  backface-visibility: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Kana {
+  transform: rotateY(180deg);
+}
+*/
+.nav {
+  z-index: 4;
+}
+
+.flip-card {
+  background-color: transparent;
+  z-index: 3;
+  margin: 5px;
+  width: 300px;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+}
+
+/* This container is needed to position the front and back side */
+.flip-card-inner {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+/* Do an horizontal flip when you move the mouse over the flip box container */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Position the front and back side */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+/* Style the front side (fallback if image is missing) */
+.flip-card-front {
+  z-index: 3;
+}
+
+/* Style the back side */
+.flip-card-back {
+  z-index: 3;
+  transform: rotateY(180deg);
+}
+
+.aboutMe {
+  display: flex
+}
+
+.bwaaaButton {
+  background: #22C1C3;
+  background: -webkit-linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  background: -moz-linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#22C1C3", endColorstr="#FDBB2D", GradientType=0);
+  border: 0px;
+  border-radius: 10px;
+  padding: 10px;
+  height: 10%;
+}
+
+.bwaaaButton:hover {
+  scale: 1.05;
+  transition: all 0.1s ease-in-out;
+}

@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="myWeb.css">
+
+    <link rel="stylesheet" href="css/myWeb.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="css/faviconANdCursors/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="css/faviconANdCursors/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="css/faviconANdCursors/favicon-16x16.png">
+    <link rel="manifest" href="css/faviconANdCursors/site.webmanifest">
+
     <script src="https://kit.fontawesome.com/629d85c946.js" crossorigin="anonymous"></script>
     <title>tekanto-music</title>
 </head>
@@ -12,30 +23,48 @@
 
 <body>
     <header class="header">
-        <h1 class="header_title">Игры</h1>
+        <div class="menu_and_title">
+            <button class="nav_icon_button"><i class="fa-solid fa-bars nav_icon"></i></button>
+            <h1 class="header_title">Сайт от Хлеба</h1>
+        </div>
+        
         <div class="header_icons">
-            <a href="https://t.me/kpessu"><i class="fa-brands fa-telegram icon"></i></a>
-            <a href="https://github.com/UsernameDZ"><i class="fa-brands fa-github icon"></i></a>
-            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1&pp=ygUJcmljayByb2xsoAcB"><i class="fa-solid fa-question icon"></i></a>
+            <a href="https://t.me/kpessu" target="_blank"><i class="fa-brands fa-telegram icon"></i></a>
+            <a href="https://github.com/UsernameDZ" target="_blank"><i class="fa-brands fa-github icon"></i></a>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1&pp=ygUJcmljayByb2xsoAcB" target="_blank"><i class="fa-solid fa-question icon"></i></a>
             <p class="icon_separator">|</p>
             <i onclick="theme()" class="fa-solid fa-sun icon theme_icon"></i>
         </div>
     </header>
 
-    <div class="pages_buttons_div"> 
-        <a href="index.html" class="page_button"><button>Главная</button></a>
-        <a href="photos.html" class="page_button"><button>Фото</button></a>
-        <a href="games.html" class="page_button"><button>Игры</button></a>
-        <a href="music.html" class="page_button"><button>Музыка</button></a>
-        <a href="js.html" class="page-button"><button>JS</button></a>
-    </div>
+    <div class="page">
+        <nav class="nav">
+            <a href="index.html" class="page_button"><button>Главная</button></a>
+            <a href="photos.html" class="page_button"><button>Галерея</button></a>
+            <a href="chat.html" class="page_button"><button>Чат</button></a>
+            <a href="games.html" class="page_button"><button>Игры и петы</button></a>
+            <a href="music.html" class="page_button"><button>Музыка</button></a>
+            <a href="jokes.html" class="page_button"><button>Приколы</button></a>
+            <a href="cod.html" class="page_button marginBottom"><button><span class="nav_accent">Код</span></button></a>
+            <a href="versions.html"><button>Что нового в версии 2.0?</button></a>
+            <a class="page_button"><button>Тут не могла бы быть ваша реклама</button></a>
+        </nav>
 
-    <p></p>
+        <main class="main">
+            
+        </main>
+    </div>
+    
+    
 
     <footer class="footer">
-        <p class="footer_text">Этот сайт - шутка. V 1.6 от 30/07/2025</p>
+        <p class="footer_text">Этот сайт - шутка. V 1.7 от 04/08/2025 (последний день лета...)</p>
+        <div class="header_icons">
+            <a href="https://t.me/kpessu" target="_blank"><i class="fa-brands fa-telegram icon"></i></a>
+            <a href="https://github.com/UsernameDZ" target="_blank"><i class="fa-brands fa-github icon"></i></a>
+        </div>
     </footer>
 
-    <script src="myWeb.js"></script>
+    <script src="js/myWeb.js"></script>
 </body>
 </html>

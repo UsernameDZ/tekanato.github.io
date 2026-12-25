@@ -1,0 +1,127 @@
+:root {
+  color-scheme: light dark;
+
+  --light-bg: rgb(255, 0, 170);
+  --light-bgaccent: #fbff00;
+  --light-color: #e9e62b;
+  --light-accent: #2b1ea0;
+
+  /*--light-bg: #f6f6f6;
+  --light-bgaccent: #d6e4f0;
+  --light-color: #212121;
+  --light-accent: #1e56a0;*/
+
+  --dark-bg: #212121;
+  --dark-bgaccent: #323232;
+  --dark-color: rgb(248, 248, 255);
+  --dark-accent: #ff14c6;
+}
+
+.light {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+
+
+.chatButtons {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+
+    height: 100%;
+    width: 50%;
+}
+
+@media (max-width: 600px) {
+    .chatButtons {
+            align-items: center
+    }
+}
+
+.chatButtons input {
+    height: 25px;
+    width: 100%;
+
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    color: light-dark(var(--light-color), var(--dark-color));
+
+    border: solid 1px transparent;
+    border-radius: 1px;
+
+    padding: 2px;
+    margin: 0 0 3px 0;
+
+    border: solid 0px transparent;
+    border-radius: 5px;
+
+}
+
+#nameInput {
+  width: 90%;
+}
+.chatButtons input[type='color'] {
+    width: 10%;
+    margin-left: 3px;
+}
+
+.nameDiv {
+    display: flex;
+    flex-direction: row;
+}
+
+#messageInput {
+    width: 100%;
+    height: 100%;
+}
+
+#sendButton {
+    color: grey;
+    background-color: #323232;
+
+    width: 20%;
+    height: 20px;
+
+    border: solid 0px transparent;
+    border-radius: 5px;
+}
+
+.popupWrapper {
+  background: rgba(0,0,0,0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.popup {
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+  margin: 10% auto;
+  padding: 20px;
+  background: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+  position: relative;
+}
+
+.popup a{
+  background: light-dark(var(--light-accent), var(--dark-accent));
+  color: light-dark(var(--light-color), var(--dark-color));
+  text-decoration: none;
+  padding: 6px 10px;
+}
+
+.popup p{
+  margin: 20px;
+}
+.popupClose {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  cursor: pointer;
+}

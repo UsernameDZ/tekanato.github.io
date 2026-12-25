@@ -1,0 +1,229 @@
+:root {
+  color-scheme: light dark;
+
+  --light-bg: rgb(255, 0, 170);
+  --light-bgaccent: #fbff00;
+  --light-color: #e9e62b;
+  --light-accent: #2b1ea0;
+
+  /*--light-bg: #f6f6f6;
+  --light-bgaccent: #d6e4f0;
+  --light-color: #212121;
+  --light-accent: #1e56a0;*/
+
+  --dark-bg: #212121;
+  --dark-bgaccent: #323232;
+  --dark-color: rgb(248, 248, 255);
+  --dark-accent: #ff14c6;
+}
+
+.light {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+
+/* Clock Bomb*/
+
+.clock_bomb_p {
+    color: light-dark(var(--light-accent), var(--dark-accent));
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    
+    font-size: 1.5em;
+    font-weight: bold;
+
+    text-align: center;
+
+    padding: 15px 5px;
+
+    border-radius: 20px;
+
+    margin: 0 0 5px 0;
+}
+
+.clock_bomb_p:hover {
+    color: light-dark(var(--light-color), var(--dark-color));
+    background-color: red;
+
+
+    transition: all 0.3s ease-in-out;
+}
+
+
+/*Home Cat img */
+#catimg {
+    width: 100%;
+    
+}
+
+
+
+
+/* Home random buttos div */
+.random_buttons_div {
+    background-color: light-dark(var(--light-bg), var(--dark-bg));
+
+    display: flex;
+    justify-content: space-between;
+    
+    margin: 20px 0;
+    padding: 5px;
+}
+
+.random_buttons_div button {
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    color: light-dark(var(--light-color), var(--dark-color));
+
+    border: solid 1px light-dark(var(--light-bg), var(--dark-bg));
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    padding: 10px 20px;
+    cursor: url('images/cursorEmoji1.ico'), auto;
+
+    width: 20%;
+    height: auto;
+}
+
+.random_buttons_div button:hover {
+    background-color: light-dark(var(--light-accent), var(--dark-accent));
+
+    scale: 1.05;
+    transition: all 0.3s ease-in-out;
+}
+
+.random_buttons_div button:active {
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    scale: 0.95;
+}
+
+
+.bombImg {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+}
+
+.bombImg.hidden {
+    visibility: hidden;
+}
+.bombImg.visible {
+    visibility: visible;
+}
+
+.passwordDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+.inputNumber {
+    height: 25px;
+    width: 200px;
+
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    color: light-dark(var(--light-color), var(--dark-color));
+
+    border: solid 1px transparent;
+    border-radius: 1px;
+
+    padding: 2px;
+    -moz-appearance: textfield;
+}
+
+.passwordPStatus {
+    font-size: smaller;
+
+    margin: 2px 0;
+}
+
+.passwordPStatus.red {
+    color: rgb(189, 13, 13);
+}
+
+.passwordPStatus.yellow {
+    color: rgb(212, 154, 27);
+}
+
+.passwordPStatus.green {
+    color: green;
+    
+}
+
+#infoAboutMe {
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    color: light-dark(var(--light-color), var(--dark-color));
+
+    border: solid 1px light-dark(var(--light-bg), var(--dark-bg));
+    border-radius: 5px;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    padding: 10px 20px;
+    cursor: url('images/cursorEmoji1.ico'), auto;
+
+    width: 20%;
+    height: auto;
+}
+
+#infoAboutMe:hover {
+    background-color: light-dark(var(--light-accent), var(--dark-accent));
+
+    scale: 1.05;
+    transition: all 0.3s ease-in-out;
+}
+
+/*Cookies*/
+.cookies {
+    background-color: #222831;
+    color: white;
+
+    border: solid 3px light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+    
+    width: 50%;
+    height: 50vh;
+}
+
+.cookies_about {
+    font-size: 4vh;
+    font-weight: bold;
+    text-align: center;
+
+    margin: 10px;
+}
+
+.cookies button {
+    background-color: light-dark(var(--light-bgaccent), var(--dark-bgaccent));
+    color: white;
+
+    padding: 10px;
+    margin: 10px;
+
+    border: none;
+    border-radius: 5px;
+
+}
