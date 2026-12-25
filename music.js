@@ -1,17 +1,3 @@
-
-const icon = document.querySelector('.theme_icon');
-function theme() {
-    if (icon.classList.contains('fa-moon')) {
-        icon.classList.remove('fa-moon');
-        icon.classList.add('fa-sun');
-    } else {
-        icon.classList.remove('fa-sun');
-        icon.classList.add('fa-moon');
-    }
-}
-
-
-
 const playlistOnButton = document.getElementById('onPlaylistButton');
 const playlistModeButton = document.getElementById('playlistModeButton');
 const playlistModeP = document.getElementById('playlistModeP');
@@ -31,6 +17,7 @@ const playButtons = [
     document.getElementById('song12'),
     document.getElementById('song13'),
     document.getElementById('song14'),
+    document.getElementById('song15'),
 ];
 
 const progressBars = [
@@ -48,6 +35,7 @@ const progressBars = [
     document.getElementById('progress12'),
     document.getElementById('progress13'),
     document.getElementById('progress14'),
+    document.getElementById('progress15'),
 ];
 
 const timeActual = [
@@ -65,6 +53,7 @@ const timeActual = [
     document.getElementById('timeActual12'),
     document.getElementById('timeActual13'),
     document.getElementById('timeActual14'),
+    document.getElementById('timeActual15'),
 ];
 
 const timeAll = [
@@ -82,23 +71,24 @@ const timeAll = [
     document.getElementById('timeAll12'),
     document.getElementById('timeAll13'),
     document.getElementById('timeAll14'),
-
+    document.getElementById('timeAll15'),
 ]
 const audios = [
-    new Audio('musicForMusicPage/theDistortionistGhost.mp3'),
-    new Audio('musicForMusicPage/colorbarsGhost.mp3'),
-    new Audio('musicForMusicPage/dontBeliveInT(TetoAndMiku).mp3'),
-    new Audio('musicForMusicPage/videoplayback.m4a'),
-    new Audio('musicForMusicPage/BUTCHER VANITY  Yi Xi.mp3'),
-    new Audio('musicForMusicPage/Alan_Walker_Anne_Gudrun_Avalon.mp3'),
-    new Audio('musicForMusicPage/20 - Battaille Decisive.mp3'),
-    new Audio('musicForMusicPage/the-living-tombstone-my-ordinary-life.mp3'),
-    new Audio('musicForMusicPage/Reckless Battery Burns (feat. Vane Lily).mp3'),
-    new Audio('musicForMusicPage/Kelly_Clarkson_Stronger_What_Doesnt_Kill_You_CeeNaija_com_.mp3'),
-    new Audio('musicForMusicPage/YOASOBI「UNDEAD」_Official_Music_Video／『〈物語〉シリーズ_オフ&モンスターシーズン』主題歌.mp3'),
-    new Audio('musicForMusicPage/Yuma, Stardust, Asterian, Kevin  SCAPEG♾AT [Original Song].mp3'),
-    new Audio('musicForMusicPage/thefatrat_feat_laura_brehm_monody_feat_laura_brehm_71940934.mp3'),
-    new Audio('musicForMusicPage/【v4flower】HYPERDONTIA【Original Song Collaboration】.mp3')
+    new Audio('sounds/music/theDistortionistGhost.mp3'),
+    new Audio('sounds/music/colorbarsGhost.mp3'),
+    new Audio('sounds/music/dontBeliveInT(TetoAndMiku).mp3'),
+    new Audio('sounds/music/videoplayback.m4a'),
+    new Audio('sounds/music/BUTCHER VANITY  Yi Xi.mp3'),
+    new Audio('sounds/music/Alan_Walker_Anne_Gudrun_Avalon.mp3'),
+    new Audio('sounds/music/20 - Battaille Decisive.mp3'),
+    new Audio('sounds/music/the-living-tombstone-my-ordinary-life.mp3'),
+    new Audio('sounds/music/Reckless Battery Burns (feat. Vane Lily).mp3'),
+    new Audio('sounds/music/Kelly_Clarkson_Stronger_What_Doesnt_Kill_You_CeeNaija_com_.mp3'),
+    new Audio('sounds/music/YOASOBI「UNDEAD」_Official_Music_Video／『〈物語〉シリーズ_オフ&モンスターシーズン』主題歌.mp3'),
+    new Audio('sounds/music/Yuma, Stardust, Asterian, Kevin  SCAPEG♾AT [Original Song].mp3'),
+    new Audio('sounds/music/thefatrat_feat_laura_brehm_monody_feat_laura_brehm_71940934.mp3'),
+    new Audio('sounds/music/【v4flower】HYPERDONTIA【Original Song Collaboration】.mp3'),
+    new Audio('sounds/music/FullMoon-ArimaKana-FullsongMV.mp3'),
 ];
 const numberOfAudios = audios.length;
 
