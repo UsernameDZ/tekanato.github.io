@@ -143,7 +143,7 @@ function verify() {
         passwordOneStatus.classList.add("yellow");
         passwordOneStatus.textContent = "Ожидайте...";
         setTimeout(() => {
-            secret(0)
+            secret("1")
         }, Math.floor(Math.random() * 3000));
     } else if (value === "8800") {
         passwordOneStatus.classList.remove("red");
@@ -155,7 +155,7 @@ function verify() {
         passwordOneStatus.classList.add("yellow");
         passwordOneStatus.textContent = "Ожидайте...";
         setTimeout(() => {
-            secret(1)
+            secret("2")
         }, Math.floor(Math.random() * 3000));
     } else if (value === "123456") {
         inputPassword.disabled = true;
@@ -174,11 +174,11 @@ function verify() {
 inputPassword.addEventListener("input", verify);
 
 function secret(id) {
-    if (id = 0) {
+    if (id = "1") {
         passwordOneStatus.classList.remove("yellow");
         passwordOneStatus.classList.add("green");
         passwordOneStatus.textContent = "Верно. https://t.me/+u_W0wQn7625kOGNk Одноразовая ссылка"; 
-    } else if (id = 1) {
+    } else if (id = "2") {
         passwordOneStatus.classList.remove("yellow");
         passwordOneStatus.classList.add("green");
         passwordOneStatus.textContent = "Верно. Пожалуйста обратитесь к Хлебу, он помолиться за Вас Ариме Кане"; 
