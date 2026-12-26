@@ -84,7 +84,7 @@ const audios = [
     new Audio('sounds/music/the-living-tombstone-my-ordinary-life.mp3'),
     new Audio('sounds/music/Reckless Battery Burns (feat. Vane Lily).mp3'),
     new Audio('sounds/music/Kelly_Clarkson_Stronger_What_Doesnt_Kill_You_CeeNaija_com_.mp3'),
-    new Audio('sounds/music/YOASOBI「UNDEAD」_Official_Music_Video／『〈物語〉シリーズ_オフ&モンスターシーズン』主題歌.mp3'),
+    new Audio('sounds/music/YOASOBI「UNDEAD」_Official_Music_Video『〈物語〉シリーズ_オフ&モンスターシーズン』主題歌.mp3'),
     new Audio('sounds/music/Yuma, Stardust, Asterian, Kevin  SCAPEG♾AT [Original Song].mp3'),
     new Audio('sounds/music/thefatrat_feat_laura_brehm_monody_feat_laura_brehm_71940934.mp3'),
     new Audio('sounds/music/【v4flower】HYPERDONTIA【Original Song Collaboration】.mp3'),
