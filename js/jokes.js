@@ -83,7 +83,7 @@ function randomColorBody() {
 
 
 function playSound2() {
-    const audio = new Audio('sounds/indexSouds/deathPaletteSong.mp3');
+    const audio = new Audio('sounds/indexSounds/deathPaletteSong.mp3');
     audio.play();
 }
 
