@@ -1,2 +1,2 @@
 # tekanato.github.io
-website lerning
+I just do it for fun
